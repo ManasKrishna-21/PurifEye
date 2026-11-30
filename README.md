@@ -275,6 +275,22 @@ To explore the underlying deep learning mathematics, non-maximum suppression alg
 
 ---
 
+## 🔭 Future Scope
+
+* **Night-Time Monitoring:** Add infrared or active illumination support, backed by new night-time training data.
+* **Difficult Conditions:** Collect more samples with glare, foam, and partly submerged bottles to improve detection reliability.
+* **More Waste Categories:** Extend detection beyond bottles to other floating debris, such as plastic bags, cans, and food containers.
+* **Field Validation:** Test the system on edge devices at real river sites and compare automated counts with manual counts.
+* **Multi-Station Monitoring:** Combine data from several camera stations to show pollution trends and support cleanup planning.
+
+---
+
+## ✅ Conclusion
+
+PurifEye is a CPU-first computer vision platform for detecting, tracking, and counting floating plastic bottles in rivers. It combines YOLOv8 Nano, overlapped tiling, persistent tracking, and a local web dashboard, with multiple operating modes to balance speed against detection of small bottles. With further field testing and broader training data, it can become a more dependable tool for monitoring river pollution and guiding cleanup efforts before plastic reaches the ocean.
+
+---
+
 ## 📄 License & Attribution
 
 - **Dataset:** *5,592 Plastic Bottles in Rivers* (Pascal VOC annotations, collected across 6 nations).
